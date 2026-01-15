@@ -1,0 +1,1351 @@
+[
+  {
+    "question_id": "TECH_001",
+    "question": "Which one of the following query will display the name and regno of visitors who are in Kolkata?",
+    "options": [
+      "SELECT name, regno FROM PATIENT WHERE city = 'Kolkata';",
+      "SELECT regno FROM VISITORS WHERE city = 'Kolkata';",
+      "SELECT name FROM VISITORS WHERE city = 'Kolkata';",
+      "SELECT name, regno FROM VISITORS WHERE city = 'Kolkata';"
+    ],
+    "correct_answer": 3,
+    "tags": [
+      "DBMS"
+    ]
+  },
+  {
+    "question_id": "TECH_002",
+    "question": "Select the correct method which is used to transform each element of a collection.",
+    "options": [
+      "skip",
+      "reduce",
+      "map",
+      "collect"
+    ],
+    "correct_answer": 2,
+    "tags": [
+      "Programming"
+    ]
+  },
+  {
+    "question_id": "TECH_003",
+    "question": "Which one of the following is used to make a list that lists the items with numbers?",
+    "options": [
+      "<ol>",
+      "<list>",
+      "<ul>",
+      "<dl>"
+    ],
+    "correct_answer": 0,
+    "tags": [
+      "Web Development"
+    ]
+  },
+  {
+    "question_id": "TECH_004",
+    "question": "Overloading without explicit arguments are called:",
+    "options": [
+      "Binary operator",
+      "Arithmetic operator",
+      "None of the above",
+      "Unary operator overloading"
+    ],
+    "correct_answer": 3,
+    "tags": [
+      "OOPS"
+    ]
+  },
+  {
+    "question_id": "TECH_005",
+    "question": "Which of the following is not an example for Block Storage?",
+    "options": [
+      "S3",
+      "Local hard disk",
+      "SAN",
+      "iSCSI"
+    ],
+    "correct_answer": 0,
+    "tags": [
+      "Cloud Computing"
+    ]
+  },
+  {
+    "question_id": "TECH_006",
+    "question": "Adding more compute resources is known as:",
+    "options": [
+      "Horizontal scaling",
+      "Vertical scaling"
+    ],
+    "correct_answer": 1,
+    "tags": [
+      "Cloud Computing"
+    ]
+  },
+  {
+    "question_id": "TECH_007",
+    "question": "Which data structure is used for implementing recursion?",
+    "options": [
+      "Stack",
+      "Queue",
+      "List",
+      "Array"
+    ],
+    "correct_answer": 0,
+    "tags": [
+      "DSA"
+    ]
+  },
+  {
+    "question_id": "TECH_008",
+    "question": "Which programming language is known for its use in artificial intelligence?",
+    "options": [
+      "C++",
+      "Python",
+      "COBOL",
+      "FORTRAN"
+    ],
+    "correct_answer": 1,
+    "tags": [
+      "Programming"
+    ]
+  },
+  {
+    "question_id": "TECH_009",
+    "question": "The data structure required for Breadth First Traversal on a graph is?",
+    "options": [
+      "Array",
+      "Stack",
+      "Tree",
+      "Queue"
+    ],
+    "correct_answer": 3,
+    "tags": [
+      "DSA"
+    ]
+  },
+  {
+    "question_id": "TECH_010",
+    "question": "What is a bit array?",
+    "options": [
+      "Data structure that compactly stores bits",
+      "Data structure for representing arrays of records",
+      "Array in which elements are not present in continuous locations",
+      "An array in which most of the elements have the same value"
+    ],
+    "correct_answer": 0,
+    "tags": [
+      "DSA"
+    ]
+  },
+  {
+    "question_id": "TECH_011",
+    "question": "Which of the following is not a function of the operating system?",
+    "options": [
+      "Memory management",
+      "Virus protection",
+      "Process scheduling",
+      "File management"
+    ],
+    "correct_answer": 1,
+    "tags": [
+      "Operating System"
+    ]
+  },
+  {
+    "question_id": "TECH_012",
+    "question": "Which is the most appropriate data structure for reversing a word?",
+    "options": [
+      "Stack",
+      "Queue",
+      "Graph",
+      "Tree"
+    ],
+    "correct_answer": 0,
+    "tags": [
+      "DSA"
+    ]
+  },
+  {
+    "question_id": "TECH_013",
+    "question": "What is the time complexity of binary search in the worst case?",
+    "options": [
+      "O(n)",
+      "O(log n)",
+      "O(n log n)",
+      "O(1)"
+    ],
+    "correct_answer": 1,
+    "tags": [
+      "DSA"
+    ]
+  },
+  {
+    "question_id": "TECH_014",
+    "question": "Which feature of OOP indicates code reusability?",
+    "options": [
+      "Abstraction",
+      "Polymorphism",
+      "Encapsulation",
+      "Inheritance"
+    ],
+    "correct_answer": 3,
+    "tags": [
+      "OOPS"
+    ]
+  },
+  {
+    "question_id": "TECH_015",
+    "question": "What is the primary goal of software testing?",
+    "options": [
+      "To identify defects",
+      "To ensure software meets requirements",
+      "To assess system performance",
+      "All of the above"
+    ],
+    "correct_answer": 3,
+    "tags": [
+      "Software Testing"
+    ]
+  },
+  {
+    "question_id": "TECH_016",
+    "question": "What is a test case?",
+    "options": [
+      "A document that describes test inputs, execution conditions, and expected results",
+      "A checklist for software deployment",
+      "A list of software bugs",
+      "A software requirement document"
+    ],
+    "correct_answer": 0,
+    "tags": [
+      "Software Testing"
+    ]
+  },
+  {
+    "question_id": "TECH_017",
+    "question": "What is Cloud Computing?",
+    "options": [
+      "Providing services like storage, servers, databases, and networking over the internet",
+      "Storing data in a database",
+      "A tool used to create an application",
+      "None of the mentioned"
+    ],
+    "correct_answer": 0,
+    "tags": [
+      "Cloud Computing"
+    ]
+  },
+  {
+    "question_id": "TECH_018",
+    "question": "Which of the following are the features of cloud computing?",
+    "options": [
+      "Security",
+      "Availability",
+      "Large Network Access",
+      "All of the mentioned"
+    ],
+    "correct_answer": 3,
+    "tags": [
+      "Cloud Computing"
+    ]
+  },
+  {
+    "question_id": "TECH_019",
+    "question": "What is the function of a router in a network?",
+    "options": [
+      "Connects different networks and routes data",
+      "Amplifies network signals",
+      "Converts digital signals to analog",
+      "Stores data"
+    ],
+    "correct_answer": 0,
+    "tags": [
+      "Computer Networks"
+    ]
+  },
+  {
+    "question_id": "TECH_020",
+    "question": "What is the primary function of DNS (Domain Name System)?",
+    "options": [
+      "Encrypting data",
+      "Translating domain names to IP addresses",
+      "Routing packets",
+      "Blocking unauthorized users"
+    ],
+    "correct_answer": 1,
+    "tags": [
+      "Computer Networks"
+    ]
+  },
+  {
+    "question_id": "TECH_021",
+    "question": "Which layer of the OSI model is responsible for routing?",
+    "options": [
+      "Data Link Layer",
+      "Network Layer",
+      "Transport Layer",
+      "Session Layer"
+    ],
+    "correct_answer": 1,
+    "tags": [
+      "Computer Networks"
+    ]
+  },
+  {
+    "question_id": "TECH_022",
+    "question": "What does SaaS stand for?",
+    "options": [
+      "Software and Applications as a Service",
+      "System as a Service",
+      "Software as a Service",
+      "Storage as a Service"
+    ],
+    "correct_answer": 2,
+    "tags": [
+      "Cloud Computing"
+    ]
+  },
+  {
+    "question_id": "TECH_023",
+    "question": "What are the main deployment models of cloud computing?",
+    "options": [
+      "Public, Private, Hybrid, and Community",
+      "Internal, External, Combined, and Distributed",
+      "Large, Medium, Small, and Personal",
+      "Infrastructure, Platform, and Software"
+    ],
+    "correct_answer": 0,
+    "tags": [
+      "Cloud Computing"
+    ]
+  },
+  {
+    "question_id": "TECH_024",
+    "question": "Which of the following cloud service models provides virtualized hardware resources?",
+    "options": [
+      "SaaS",
+      "PaaS",
+      "IaaS",
+      "CaaS"
+    ],
+    "correct_answer": 2,
+    "tags": [
+      "Cloud Computing"
+    ]
+  },
+  {
+    "question_id": "TECH_025",
+    "question": "Which cloud provider offers the Elastic Compute Cloud (EC2) service?",
+    "options": [
+      "Google Cloud Platform",
+      "Microsoft Azure",
+      "Amazon Web Services",
+      "IBM Cloud"
+    ],
+    "correct_answer": 2,
+    "tags": [
+      "Cloud Computing"
+    ]
+  },
+  {
+    "question_id": "TECH_026",
+    "question": "Which protocol is used for sending emails?",
+    "options": [
+      "FTP",
+      "SMTP",
+      "HTTP",
+      "POP"
+    ],
+    "correct_answer": 1,
+    "tags": [
+      "Computer Networks"
+    ]
+  },
+  {
+    "question_id": "TECH_027",
+    "question": "What is Cyber Security?",
+    "options": [
+      "Cyber Security provides security against malware",
+      "Cyber Security provides security against cyber-terrorists",
+      "Cyber Security protects a system from cyber attacks",
+      "All of the mentioned"
+    ],
+    "correct_answer": 3,
+    "tags": [
+      "Cybersecurity"
+    ]
+  },
+  {
+    "question_id": "TECH_028",
+    "question": "What does the term \"phishing\" refer to in cybersecurity?",
+    "options": [
+      "A type of network attack",
+      "Sending fraudulent emails to obtain sensitive information",
+      "A method of encrypting data",
+      "Scanning for open ports on a network"
+    ],
+    "correct_answer": 1,
+    "tags": [
+      "Cybersecurity"
+    ]
+  },
+  {
+    "question_id": "TECH_029",
+    "question": "What does \"VPN\" stand for?",
+    "options": [
+      "Virtual Private Network",
+      "Verified Personal Node",
+      "Virtual Public Network",
+      "Variable Protocol Network"
+    ],
+    "correct_answer": 0,
+    "tags": [
+      "Cybersecurity"
+    ]
+  },
+  {
+    "question_id": "TECH_030",
+    "question": "Which of the following is an example of two-factor authentication (2FA)?",
+    "options": [
+      "Username and password",
+      "Password and security question",
+      "Password and one-time code sent to mobile",
+      "Security question and CAPTCHA"
+    ],
+    "correct_answer": 2,
+    "tags": [
+      "Cybersecurity"
+    ]
+  },
+  {
+    "question_id": "TECH_031",
+    "question": "What is the primary purpose of a firewall?",
+    "options": [
+      "To monitor and control incoming and outgoing network traffic",
+      "To detect viruses",
+      "To provide encryption for data transmission",
+      "To back up data"
+    ],
+    "correct_answer": 0,
+    "tags": [
+      "Cybersecurity"
+    ]
+  },
+  {
+    "question_id": "TECH_032",
+    "question": "Which of the following is a strong password example?",
+    "options": [
+      "password123",
+      "12345678",
+      "P@ssw0rd#2024",
+      "mynameisjohn"
+    ],
+    "correct_answer": 2,
+    "tags": [
+      "Cybersecurity"
+    ]
+  },
+  {
+    "question_id": "TECH_033",
+    "question": "What is the purpose of a MAC address?",
+    "options": [
+      "To uniquely identify a device on a network",
+      "To provide internet access",
+      "To assign IP addresses dynamically",
+      "To measure network speed"
+    ],
+    "correct_answer": 0,
+    "tags": [
+      "Computer Networks"
+    ]
+  },
+  {
+    "question_id": "TECH_034",
+    "question": "What does DHCP stand for?",
+    "options": [
+      "Dynamic Host Configuration Protocol",
+      "Data Host Communication Protocol",
+      "Digital Hypertext Configuration Protocol",
+      "Distributed Host Control Protocol"
+    ],
+    "correct_answer": 0,
+    "tags": [
+      "Computer Networks"
+    ]
+  },
+  {
+    "question_id": "TECH_035",
+    "question": "Which cloud model combines both public and private cloud environments?",
+    "options": [
+      "Public Cloud",
+      "Private Cloud",
+      "Hybrid Cloud",
+      "Distributed Cloud"
+    ],
+    "correct_answer": 2,
+    "tags": [
+      "Cloud Computing"
+    ]
+  },
+  {
+    "question_id": "TECH_036",
+    "question": "In cloud computing, what is the meaning of \"pay-as-you-go\" pricing?",
+    "options": [
+      "Paying for the entire infrastructure upfront",
+      "Paying based on resource consumption",
+      "Paying fixed monthly fees regardless of usage",
+      "Paying only for hardware installations"
+    ],
+    "correct_answer": 1,
+    "tags": [
+      "Cloud Computing"
+    ]
+  },
+  {
+    "question_id": "TECH_037",
+    "question": "What is a database?",
+    "options": [
+      "Organized collection of information that cannot be accessed, updated, and managed",
+      "Collection of data or information without organizing",
+      "Organized collection of data or information that can be accessed, updated, and managed",
+      "Organized collection of data that cannot be updated"
+    ],
+    "correct_answer": 2,
+    "tags": [
+      "DBMS"
+    ]
+  },
+  {
+    "question_id": "TECH_038",
+    "question": "Which type of data can be stored in the database?",
+    "options": [
+      "Image oriented data",
+      "Text files containing data",
+      "Data in the form of audio or video",
+      "All of the above"
+    ],
+    "correct_answer": 3,
+    "tags": [
+      "DBMS"
+    ]
+  },
+  {
+    "question_id": "TECH_039",
+    "question": "__________ is a set of one or more attributes taken collectively to uniquely identify a record.",
+    "options": [
+      "Primary Key",
+      "Foreign Key",
+      "Super Key",
+      "Candidate Key"
+    ],
+    "correct_answer": 2,
+    "tags": [
+      "DBMS"
+    ]
+  },
+  {
+    "question_id": "TECH_040",
+    "question": "How many layers are there in the OSI model?",
+    "options": [
+      "5",
+      "6",
+      "7",
+      "8"
+    ],
+    "correct_answer": 2,
+    "tags": [
+      "Computer Networks"
+    ]
+  },
+  {
+    "question_id": "TECH_041",
+    "question": "What is a brute-force attack?",
+    "options": [
+      "Physically damaging a computer system",
+      "Trying all possible password combinations to gain access",
+      "Sending malicious software to a target",
+      "Monitoring network traffic"
+    ],
+    "correct_answer": 1,
+    "tags": [
+      "Cybersecurity"
+    ]
+  },
+  {
+    "question_id": "TECH_042",
+    "question": "What is an AVL tree?",
+    "options": [
+      "A tree which is unbalanced and is a height balanced tree",
+      "A tree which is balanced and is a height balanced tree",
+      "A tree with at most 3 children",
+      "A tree with three children"
+    ],
+    "correct_answer": 1,
+    "tags": [
+      "DSA"
+    ]
+  },
+  {
+    "question_id": "TECH_043",
+    "question": "What is the key difference between verification and validation?",
+    "options": [
+      "Verification checks \"what\", validation checks \"how\"",
+      "Verification checks requirements, validation checks implementation",
+      "Verification is done after validation",
+      "No difference"
+    ],
+    "correct_answer": 1,
+    "tags": [
+      "Software Testing"
+    ]
+  },
+  {
+    "question_id": "TECH_044",
+    "question": "Which of the following is an example of an operating system?",
+    "options": [
+      "Microsoft Word",
+      "Linux",
+      "Google Chrome",
+      "Intel"
+    ],
+    "correct_answer": 1,
+    "tags": [
+      "Operating System"
+    ]
+  },
+  {
+    "question_id": "TECH_045",
+    "question": "Which of the following is not a programming language?",
+    "options": [
+      "Python",
+      "Java",
+      "HTML",
+      "SQL"
+    ],
+    "correct_answer": 2,
+    "tags": [
+      "Programming"
+    ]
+  },
+  {
+    "question_id": "TECH_046",
+    "question": "Which methodology is used to perform maintenance testing?",
+    "options": [
+      "Breadth test and depth test",
+      "Confirmation testing",
+      "Retesting",
+      "Sanity testing"
+    ],
+    "correct_answer": 1,
+    "tags": [
+      "Software Testing"
+    ]
+  },
+  {
+    "question_id": "TECH_047",
+    "question": "Which of the following is not part of the test document?",
+    "options": [
+      "Test Case",
+      "Requirements Traceability Matrix (RTM)",
+      "Test Strategy",
+      "Project Initiation Note (PIN)"
+    ],
+    "correct_answer": 3,
+    "tags": [
+      "Software Testing"
+    ]
+  },
+  {
+    "question_id": "TECH_048",
+    "question": "Which of the following is not a valid phase of SDLC?",
+    "options": [
+      "Testing Phase",
+      "Requirement Phase",
+      "Deployment Phase",
+      "Testing Closure"
+    ],
+    "correct_answer": 3,
+    "tags": [
+      "Software Testing"
+    ]
+  },
+  {
+    "question_id": "TECH_049",
+    "question": "Functional testing is a ______?",
+    "options": [
+      "Test design technique",
+      "Test level",
+      "SDLC model",
+      "Test type"
+    ],
+    "correct_answer": 3,
+    "tags": [
+      "Software Testing"
+    ]
+  },
+  {
+    "question_id": "TECH_050",
+    "question": "What is the main function of CPU in a computer system?",
+    "options": [
+      "Storage of data",
+      "Execution of instructions",
+      "Display of output",
+      "Input of data"
+    ],
+    "correct_answer": 1,
+    "tags": [
+      "Operating System"
+    ]
+  },
+  {
+    "question_id": "TECH_051",
+    "question": "Which component stores data and instructions that can be quickly accessed by CPU?",
+    "options": [
+      "Hard Disk Drive",
+      "RAM",
+      "CPU",
+      "ROM"
+    ],
+    "correct_answer": 1,
+    "tags": [
+      "Operating System"
+    ]
+  },
+  {
+    "question_id": "TECH_052",
+    "question": "Which of the following is a non-volatile storage device?",
+    "options": [
+      "RAM",
+      "CPU",
+      "HDD",
+      "Cache Memory"
+    ],
+    "correct_answer": 2,
+    "tags": [
+      "Operating System"
+    ]
+  },
+  {
+    "question_id": "TECH_053",
+    "question": "Which of the following is not an input device?",
+    "options": [
+      "Keyboard",
+      "Monitor",
+      "Mouse",
+      "Microphone"
+    ],
+    "correct_answer": 1,
+    "tags": [
+      "Operating System"
+    ]
+  },
+  {
+    "question_id": "TECH_054",
+    "question": "What is the primary function of ALU?",
+    "options": [
+      "Control memory operations",
+      "Perform logical operations",
+      "Execute input/output operations",
+      "Perform arithmetic operations"
+    ],
+    "correct_answer": 3,
+    "tags": [
+      "Operating System"
+    ]
+  },
+  {
+    "question_id": "TECH_055",
+    "question": "In which topology does failure of a single device not affect the entire network?",
+    "options": [
+      "Bus Topology",
+      "Star Topology",
+      "Ring Topology",
+      "Mesh Topology"
+    ],
+    "correct_answer": 3,
+    "tags": [
+      "Computer Networks"
+    ]
+  },
+  {
+    "question_id": "TECH_056",
+    "question": "Which topology is simple to set up and requires less cabling?",
+    "options": [
+      "Bus",
+      "Star",
+      "Ring",
+      "Mesh"
+    ],
+    "correct_answer": 0,
+    "tags": [
+      "Computer Networks"
+    ]
+  },
+  {
+    "question_id": "TECH_057",
+    "question": "Which attack floods a network with excessive requests making it unavailable?",
+    "options": [
+      "Phishing",
+      "Spoofing",
+      "DDoS",
+      "Brute Force"
+    ],
+    "correct_answer": 2,
+    "tags": [
+      "Cybersecurity"
+    ]
+  },
+  {
+    "question_id": "TECH_058",
+    "question": "What is the principal purpose of a firewall?",
+    "options": [
+      "Data Encryption",
+      "Access Control",
+      "Data Backups",
+      "Network Speed Optimization"
+    ],
+    "correct_answer": 1,
+    "tags": [
+      "Cybersecurity"
+    ]
+  },
+  {
+    "question_id": "TECH_059",
+    "question": "What does the term phishing refer to?",
+    "options": [
+      "Catching harmful software",
+      "Deceptive attempt to obtain sensitive information",
+      "Creating secure passwords",
+      "Protecting against malware"
+    ],
+    "correct_answer": 1,
+    "tags": [
+      "Cybersecurity"
+    ]
+  },
+  {
+    "question_id": "TECH_060",
+    "question": "What is a firewall used for in a network?",
+    "options": [
+      "Protect against physical damage",
+      "Improve network aesthetics",
+      "Enhance internet speed",
+      "Block unauthorized access"
+    ],
+    "correct_answer": 3,
+    "tags": [
+      "Cybersecurity"
+    ]
+  },
+  {
+    "question_id": "TECH_061",
+    "question": "What is the purpose of encryption in cybersecurity?",
+    "options": [
+      "Speed up internet connection",
+      "Increase vulnerability",
+      "Hide device location",
+      "Securely transmit and store data"
+    ],
+    "correct_answer": 3,
+    "tags": [
+      "Cybersecurity"
+    ]
+  },
+  {
+    "question_id": "TECH_062",
+    "question": "Which malware spreads by attaching itself to other programs?",
+    "options": [
+      "Spyware",
+      "Worm",
+      "Adware",
+      "Trojan"
+    ],
+    "correct_answer": 3,
+    "tags": [
+      "Cybersecurity"
+    ]
+  },
+  {
+    "question_id": "TECH_063",
+    "question": "What is the primary goal of a DDoS attack?",
+    "options": [
+      "Steal sensitive information",
+      "Disrupt normal functioning of a system",
+      "Gain unauthorized access",
+      "Install malicious software"
+    ],
+    "correct_answer": 1,
+    "tags": [
+      "Cybersecurity"
+    ]
+  },
+  {
+    "question_id": "TECH_064",
+    "question": "What is a data structure?",
+    "options": [
+      "A programming language",
+      "A collection of algorithms",
+      "A way to store and organize data",
+      "A type of computer hardware"
+    ],
+    "correct_answer": 2,
+    "tags": [
+      "DSA"
+    ]
+  },
+  {
+    "question_id": "TECH_065",
+    "question": "Which data structure is based on the Last In First Out (LIFO) principle?",
+    "options": [
+      "Tree",
+      "Linked List",
+      "Stack",
+      "Queue"
+    ],
+    "correct_answer": 2,
+    "tags": [
+      "DSA"
+    ]
+  },
+  {
+    "question_id": "TECH_066",
+    "question": "Which one of the following is the process of inserting an element in the stack?",
+    "options": [
+      "Insert",
+      "Add",
+      "Push",
+      "None of the above"
+    ],
+    "correct_answer": 2,
+    "tags": [
+      "DSA"
+    ]
+  },
+  {
+    "question_id": "TECH_067",
+    "question": "Which of the following data structures can be used for parentheses matching?",
+    "options": [
+      "N-ary tree",
+      "Queue",
+      "Priority queue",
+      "Stack"
+    ],
+    "correct_answer": 3,
+    "tags": [
+      "DSA"
+    ]
+  },
+  {
+    "question_id": "TECH_068",
+    "question": "Which feature of OOP indicates code reusability?",
+    "options": [
+      "Abstraction",
+      "Polymorphism",
+      "Encapsulation",
+      "Inheritance"
+    ],
+    "correct_answer": 3,
+    "tags": [
+      "OOPS"
+    ]
+  },
+  {
+    "question_id": "TECH_069",
+    "question": "Which access modifier allows a member to be accessible only within its class?",
+    "options": [
+      "Public",
+      "Private",
+      "Protected",
+      "Default"
+    ],
+    "correct_answer": 1,
+    "tags": [
+      "OOPS"
+    ]
+  },
+  {
+    "question_id": "TECH_070",
+    "question": "What is the main advantage of using OOP?",
+    "options": [
+      "Code readability and reusability",
+      "Faster execution",
+      "Easier compilation",
+      "Reduced memory usage"
+    ],
+    "correct_answer": 0,
+    "tags": [
+      "OOPS"
+    ]
+  },
+  {
+    "question_id": "TECH_071",
+    "question": "What does ACID stand for in DBMS?",
+    "options": [
+      "Atomicity, Consistency, Isolation, Durability",
+      "Accuracy, Control, Isolation, Durability",
+      "Atomicity, Connectivity, Isolation, Dependency",
+      "Accuracy, Consistency, Integration, Durability"
+    ],
+    "correct_answer": 0,
+    "tags": [
+      "DBMS"
+    ]
+  },
+  {
+    "question_id": "TECH_072",
+    "question": "Which clause is used in SQL to filter rows before grouping?",
+    "options": [
+      "WHERE",
+      "GROUP",
+      "HAVING",
+      "ORDER BY"
+    ],
+    "correct_answer": 0,
+    "tags": [
+      "DBMS"
+    ]
+  },
+  {
+    "question_id": "TECH_073",
+    "question": "In a relational database, a row is also known as a:",
+    "options": [
+      "Tuple",
+      "Attribute",
+      "Field",
+      "Schema"
+    ],
+    "correct_answer": 0,
+    "tags": [
+      "DBMS"
+    ]
+  },
+  {
+    "question_id": "TECH_074",
+    "question": "Which data structure is needed to convert infix notation to postfix notation?",
+    "options": [
+      "Tree",
+      "Branch",
+      "Stack",
+      "Queue"
+    ],
+    "correct_answer": 2,
+    "tags": [
+      "data-structures",
+      "stack",
+      "expressions"
+    ]
+  },
+  {
+    "question_id": "TECH_075",
+    "question": "What is the time complexity of finding an element in a sorted array using binary search?",
+    "options": [
+      "O(1)",
+      "O(n)",
+      "O(log n)",
+      "O(n log n)"
+    ],
+    "correct_answer": 2,
+    "tags": [
+      "data-structures",
+      "algorithms",
+      "time-complexity",
+      "binary-search"
+    ]
+  },
+  {
+    "question_id": "TECH_076",
+    "question": "Which of the following is NOT a programming language?",
+    "options": [
+      "Python",
+      "JavaScript",
+      "HTML",
+      "Java"
+    ],
+    "correct_answer": 2,
+    "tags": [
+      "programming-basics",
+      "languages",
+      "web-development"
+    ]
+  },
+  {
+    "question_id": "TECH_077",
+    "question": "What is the main purpose of an operating system?",
+    "options": [
+      "To perform arithmetic operations",
+      "To manage hardware and software resources",
+      "To design websites",
+      "To provide internet access"
+    ],
+    "correct_answer": 1,
+    "tags": [
+      "operating-system",
+      "computer-fundamentals"
+    ]
+  },
+  {
+    "question_id": "TECH_078",
+    "question": "What is the main advantage of a linked list over an array?",
+    "options": [
+      "Faster access to elements",
+      "Fixed size",
+      "Dynamic size and efficient insertion/deletion",
+      "Better sorting algorithms"
+    ],
+    "correct_answer": 2,
+    "tags": [
+      "data-structures",
+      "linked-list",
+      "arrays"
+    ]
+  },
+  {
+    "question_id": "TECH_079",
+    "question": "What is cloud computing?",
+    "options": [
+      "A type of software",
+      "On-demand access to computing resources over the internet",
+      "A programming language",
+      "A hardware device"
+    ],
+    "correct_answer": 1,
+    "tags": [
+      "cloud-computing",
+      "basics"
+    ]
+  },
+  {
+    "question_id": "TECH_080",
+    "question": "Who is the father of cloud computing?",
+    "options": [
+      "Sharon B. Codd",
+      "Edgar Frank Codd",
+      "J.C.R. Licklider",
+      "Charles Bachman"
+    ],
+    "correct_answer": 2,
+    "tags": [
+      "cloud-computing",
+      "history"
+    ]
+  },
+  {
+    "question_id": "TECH_081",
+    "question": "Which of the following is not a type of cloud server?",
+    "options": [
+      "Public Cloud Servers",
+      "Private Cloud Servers",
+      "Dedicated Cloud Servers",
+      "Merged Cloud Servers"
+    ],
+    "correct_answer": 3,
+    "tags": [
+      "cloud-computing",
+      "deployment-models"
+    ]
+  },
+  {
+    "question_id": "TECH_082",
+    "question": "Which architectural layer is used as a backend in cloud computing?",
+    "options": [
+      "Cloud",
+      "Soft",
+      "Client",
+      "All of the mentioned"
+    ],
+    "correct_answer": 0,
+    "tags": [
+      "cloud-computing",
+      "architecture"
+    ]
+  },
+  {
+    "question_id": "TECH_083",
+    "question": "Which cloud deployment model is specifically designed for exclusive use by one organization?",
+    "options": [
+      "Public cloud",
+      "Private cloud",
+      "Hybrid cloud",
+      "Community cloud"
+    ],
+    "correct_answer": 1,
+    "tags": [
+      "cloud-computing",
+      "deployment-models"
+    ]
+  },
+  {
+    "question_id": "TECH_084",
+    "question": "Which of the following is a benefit of cloud computing?",
+    "options": [
+      "Limited storage capacity",
+      "Reduced operational costs",
+      "Fixed resources",
+      "High latency"
+    ],
+    "correct_answer": 1,
+    "tags": [
+      "cloud-computing",
+      "advantages"
+    ]
+  },
+  {
+    "question_id": "TECH_085",
+    "question": "Which of the following companies is NOT a major cloud service provider?",
+    "options": [
+      "Amazon",
+      "Microsoft",
+      "IBM",
+      "Dell"
+    ],
+    "correct_answer": 3,
+    "tags": [
+      "cloud-computing",
+      "providers"
+    ]
+  },
+  {
+    "question_id": "TECH_086",
+    "question": "Which protocol is commonly used for data transfer in cloud computing?",
+    "options": [
+      "FTP",
+      "HTTP",
+      "HTTPS",
+      "All of the above"
+    ],
+    "correct_answer": 3,
+    "tags": [
+      "cloud-computing",
+      "networking",
+      "protocols"
+    ]
+  },
+  {
+    "question_id": "TECH_087",
+    "question": "Which of these is NOT a characteristic of cloud computing?",
+    "options": [
+      "On-demand self-service",
+      "Resource pooling",
+      "High latency",
+      "Broad network access"
+    ],
+    "correct_answer": 2,
+    "tags": [
+      "cloud-computing",
+      "characteristics"
+    ]
+  },
+  {
+    "question_id": "TECH_088",
+    "question": "What is the primary concern with cloud computing?",
+    "options": [
+      "Scalability",
+      "Security",
+      "Cost-efficiency",
+      "Performance optimization"
+    ],
+    "correct_answer": 1,
+    "tags": [
+      "cloud-computing",
+      "security"
+    ]
+  },
+  {
+    "question_id": "TECH_089",
+    "question": "What is the primary purpose of PaaS?",
+    "options": [
+      "Provide infrastructure for virtual machines",
+      "Provide a platform for developing and deploying applications",
+      "Store large datasets",
+      "Manage hardware devices"
+    ],
+    "correct_answer": 1,
+    "tags": [
+      "Cloud Computing"
+    ]
+  },
+  {
+    "question_id": "TECH_090",
+    "question": "What is an advantage of a hybrid cloud?",
+    "options": [
+      "Exclusively public services",
+      "Limited to one organization",
+      "Flexibility in choosing public and private resources",
+      "No scalability"
+    ],
+    "correct_answer": 2,
+    "tags": [
+      "Cloud Computing"
+    ]
+  },
+  {
+    "question_id": "TECH_091",
+    "question": "What does \"pay-as-you-go\" mean in cloud computing?",
+    "options": [
+      "Upfront payment for all resources",
+      "Pay only for the resources you use",
+      "Fixed monthly charges",
+      "Free usage of services"
+    ],
+    "correct_answer": 1,
+    "tags": [
+      "Cloud Computing"
+    ]
+  },
+  {
+    "question_id": "TECH_092",
+    "question": "Which of the following is the application of cloud computing?",
+    "options": [
+      "Adobe",
+      "Paypal",
+      "Google G Suite",
+      "All of the above"
+    ],
+    "correct_answer": 3,
+    "tags": [
+      "Cloud Computing"
+    ]
+  },
+  {
+    "question_id": "TECH_093",
+    "question": "What does \"scalability\" in cloud computing refer to?",
+    "options": [
+      "The ability to handle large volumes of traffic",
+      "Adding or reducing resources as needed",
+      "Data storage optimization",
+      "Improving network speed"
+    ],
+    "correct_answer": 1,
+    "tags": [
+      "Cloud Computing"
+    ]
+  },
+  {
+    "question_id": "TECH_094",
+    "question": "Which of these is a disadvantage of public cloud?",
+    "options": [
+      "Low-cost options",
+      "Limited scalability",
+      "Security risks",
+      "Broad accessibility"
+    ],
+    "correct_answer": 2,
+    "tags": [
+      "Cloud Computing"
+    ]
+  },
+  {
+    "question_id": "TECH_095",
+    "question": "Which of the following is an example of a cloud-based storage service?",
+    "options": [
+      "Google Drive",
+      "Dropbox",
+      "OneDrive",
+      "All of the above"
+    ],
+    "correct_answer": 3,
+    "tags": [
+      "Cloud Computing"
+    ]
+  }
+]
